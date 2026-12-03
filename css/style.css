@@ -1,0 +1,42 @@
+
+/*Organisation de l'entête*/
+
+.entete {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12rem;
+    background-color: black;
+
+   
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    color: white;
+    align-self: auto;
+    font-family: "GFS Didot", 'Times New Roman', Times, serif;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   gap: 6rem;
+}
+
+.menu a {
+    color: white;
+}
+
+.youtube {
+    display: flex;
+    background-color: #DB3535;
+        align-content: flex-end;
+}
+.youtube a {
+    color: black;
+}
