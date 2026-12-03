@@ -10,23 +10,29 @@
 
 <body>
     <!-- Entête -->
-    <header>
-        <img src="/images_acceuil/logo.svg" alt="logo">
-        <h3 id="Haut">Plant <span>Nursery</span></h3>
+    <header class="entete">
+        <div id="logo">
+            <img src="/images_acceuil/logo.svg" alt="logo">
+            <h3 id="Haut">Plant <span>Nursery</span></h3>
+        </div>
 
         <nav>
-           <lu>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="https://reca-niger.org/IMG/pdf/FT_Laitue_CRADosso_V1.pdf" target="_blank">Fiches techniques</a></li>
-            <li>A propos</li>
-        </lu> 
+            <lu>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="https://reca-niger.org/IMG/pdf/FT_Laitue_CRADosso_V1.pdf" target="_blank">Fiches
+                        techniques</a></li>
+                <li>A propos</li>
+            </lu>
         </nav>
-        
+
         <img src="/images_acceuil/loupe-et-icone-de-recherche-de-couleur-verte 4 1.svg" alt="outil de recherche">
-        <img
-            src="/images_acceuil/png-clipart-black-play-button-icon-youtube-computer-icons-social-media-play-button-angle-rectangle-thumbnail 1.svg">
-       
-           <p><a href="https://www.youtube.com/results?search_query=culture+laitue" target="_blank">YouTube</a></p> 
+
+        <div id="youtube">
+            <img
+                src="/images_acceuil/png-clipart-black-play-button-icon-youtube-computer-icons-social-media-play-button-angle-rectangle-thumbnail 1.svg">
+            <p><a href="https://www.youtube.com/results?search_query=culture+laitue" target="_blank">YouTube</a></p>
+        </div>
+
     </header>
 
     <main>
@@ -34,7 +40,7 @@
         <h1>Itinéraire technique de la laitue(<span>Lactuca sativa</span>)</h1>
 
         <!--Le contenu du titre pépinière-->
-        <section id="Pepiniere">
+        <section class="itineraire" id="Pepiniere">
             <h2>1. La pépinière</h2>
             <figure>
                 <img src="/images_itineraire/semisplaquealveolé.svg" alt="semis de graine">
@@ -56,7 +62,7 @@
         </section>
 
         <!--Le contenu du titre préparation de la parcelle agricole-->
-        <section>
+        <section class="itineraire" >
             <h2 id="Preparationparcelle">2. Préparation de la parcelle avant repiquage</h2>
             <figure>
                 <img src="/images_itineraire/Amendement.svg" alt="Amendement du sol">
@@ -78,7 +84,7 @@
         </section>
 
         <!--Le contenu du titredu repiquage à la recolte-->
-        <section id="Durepiquage">
+        <section class="itineraire"  id="Durepiquage">
             <h2>3. Du repiquage à la recolte</h2>
             <video controls>
                 <source src="/images_itineraire/Download.mp4" type="video/mp4">
@@ -94,20 +100,20 @@
                 <figcaption>Asperger les semis</figcaption>
             </figure>
 
-            <p>Repiquez les plants à 25-30 cm d'écart sans enterrer le collet, maintenir le sol 
-                régulièrement frais avec des sarclages et un léger apport azoté à mi-parcours tout 
+            <p>Repiquez les plants à 25-30 cm d'écart sans enterrer le collet, maintenir le sol
+                régulièrement frais avec des sarclages et un léger apport azoté à mi-parcours tout
                 en surveillant les ravageurs. Récoltez 30 à 45 jours après la plantation en coupant
                 les salades au ras du sol tôt le matin.</p>
         </section>
 
         <!--Le contenu du titre Autres cultures -->
-        <section id="Autrescultures">
+        <section class="itineraire"  id="Autrescultures">
             <h2>4. Autres cultures vivrières et methodes de production de plants </h2>
             <figure>
                 <a href="https://fr.scribd.com/document/592282258/FIT-Tomate-2014" target="_blank">
-                      <img src="/images_itineraire/parcelle tomate 1.svg" alt="Parcelle de tomate">
+                    <img src="/images_itineraire/parcelle tomate 1.svg" alt="Parcelle de tomate">
                 </a>
-              
+
                 <figcaption>Parcelle de tomate</figcaption>
             </figure>
 
@@ -115,7 +121,7 @@
                 <a href="https://cnra.ci/nos-fiches-techniques/?tax%5Bwpdmcategory%5D=prt" target="_blank">
                     <img src="/images_itineraire/Parcelle_manioc.svg" alt="Parcelle de manioc">
                 </a>
-                
+
                 <figcaption>Parcelle de manioc</figcaption>
             </figure>
 
@@ -123,7 +129,7 @@
                 <a href="https://cnra.ci/nos-fiches-techniques/" target="_blank">
                     <img src="/images_itineraire/bouturage.svg" alt="Coupe de la tige de caféier">
                 </a>
-                
+
                 <figcaption>Coupe de la tige de café</figcaption>
             </figure>
 
@@ -133,13 +139,13 @@
                 </a>
                 <figcaption>Plant greffé</figcaption>
             </figure>
-            
-            <p>Vous pourriez consulter la fiche technique de la tomate , du manioc et d’autres techniques 
+
+            <p>Vous pourriez consulter la fiche technique de la tomate , du manioc et d’autres techniques
                 de production de plant en pépinière en cliquant sur l’image.</p>
         </section>
 
         <!--Le contenu du titre A propos-->
-        <section>
+        <section class="itineraire" >
             <h2 id="Apropos">A propos</h2>
             <figure>
                 <img src="/images_itineraire/ferme connecté.svg" alt="Ferme équipée de capteur agricole">
@@ -156,16 +162,16 @@
                 <figcaption>Digitalisation du marché vivvrier</figcaption>
             </figure>
 
-            <p>La Digital Farming School forme une nouvelle génération d'agriculteurs, de jeunes entrepreneurs 
-               et de techniciens capables d'allier pratiques agronomiques durables et outils numériques pour 
-               rendre l'agriculture plus rentable, résiliente et accessible.</p>
+            <p>La Digital Farming School forme une nouvelle génération d'agriculteurs, de jeunes entrepreneurs
+                et de techniciens capables d'allier pratiques agronomiques durables et outils numériques pour
+                rendre l'agriculture plus rentable, résiliente et accessible.</p>
         </section>
 
-         <p><a href="#Haut">Remonter</a></p>
+        <p><a href="#Haut">Remonter</a></p>
     </main>
 
-    <footer>
-         <img src="/images_acceuil/Mail.svg">
+    <footer class="footer">
+        <img src="/images_acceuil/Mail.svg">
         <img src="/images_acceuil/logo appel.svg">
         <img src="/images_acceuil/whatsapp.svg">
         <img src="/images_acceuil/localisation.svg">

@@ -10,31 +10,47 @@
 
 <body>
     <!-- Entête -->
-    <header>
-        <img src="/images_acceuil/logo.svg" alt="logo">
-        <h3>Plant <span>Nursery</span> </h3>
+    <header classe="entete">
+        <div id="logo">
+            <img src="/images_acceuil/logo.svg" alt="logo">
+            <h3>Plant <span>Nursery</span> </h3>
+        </div>
+
         <nav>
             <lu>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="itineraire.html">Itinéraire Technique</a></li>
-           <li><a href="itineraire.html#Apropos">A propos</a></li> 
-        </lu>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="itineraire.html">Itinéraire Technique</a></li>
+                <li><a href="itineraire.html#Apropos">A propos</a></li>
+            </lu>
         </nav>
-        
+
         <img src="/images_acceuil/loupe-et-icone-de-recherche-de-couleur-verte 4 1.svg">
-        <img src="/images_acceuil/png-clipart-black-play-button-icon-youtube-computer-icons-social-media-play-button-angle-rectangle-thumbnail 1.svg">
+
+        <div id="youtube">
+            <img
+                src="/images_acceuil/png-clipart-black-play-button-icon-youtube-computer-icons-social-media-play-button-angle-rectangle-thumbnail 1.svg">
 
             <p><a href="https://www.youtube.com/results?search_query=culture+laitue" target="_blank">YouTube</a></p>
-        
+        </div>
+
+
     </header>
     <!-- Contenu principal -->
     <main>
         <!-- Message et image d'accueil -->
-        <section>
-            <img src="/images_acceuil/chapeau_diplomé.svg">
-            <p>Plateforme agricole pédagogique</p>
-            <h2>Apprenez à réaliser une pépinière et la mise en place d'une <span>culture vivrière (Laitue). </span> 
-            </h2>
+        <section class="sect">
+            <div id="message">
+                <img src="/images_acceuil/chapeau_diplomé.svg">
+                <p>Plateforme agricole pédagogique</p>
+                <div>
+                    <h1>
+                        Apprenez à réaliser une pépinière et la mise en place d'une <span>culture vivrière (Laitue).
+                        </span>
+                    </h1>
+                </div>
+            </div>
+
+
             <img src="/images_acceuil/3feuilles.svg">
             <img src="/images_acceuil/parcelle_femme.svg">
         </section>
@@ -84,10 +100,10 @@
         <section>
 
             <figure>
-                    <a href="itineraire.html#Pepiniere">
-                        <img src="/images_acceuil/pepinière_salade.svg">
-                    </a>
-                    
+                <a href="itineraire.html#Pepiniere">
+                    <img src="/images_acceuil/pepinière_salade.svg">
+                </a>
+
                 <figcaption>
                     <span>Pépinière</span><br>
                     Technique de production de plants <br>
@@ -99,7 +115,7 @@
                 <a href="itineraire.html#Preparationparcelle">
                     <img src="/images_acceuil/creation_planche.svg">
                 </a>
-                
+
                 <figcaption>
                     <span>Mise en état de la parcelle</span><br>
                     Choix du site, laboure, amendement et planche.
@@ -110,11 +126,11 @@
                 <a href="itineraire.html#Durepiquage">
                     <img src="/images_acceuil/planting_salade.svg">
                 </a>
-                
+
                 <figcaption>
                     <span>Mise en place de la culture</span><br>
                     Semis, repiquage, densité, associations culturales<br>
-                     et entretien jusqu'à la recolte.
+                    et entretien jusqu'à la recolte.
                 </figcaption>
             </figure>
 
@@ -122,19 +138,19 @@
                 <a href="itineraire.html#Autrescultures">
                     <img src="/images_acceuil/culturevivrière.svg">
                 </a>
-                
+
                 <figcaption>
                     <span>Culture vivrières</span><br>
-                    Itirenaire technique d'autres cultures et autres methodes<br> 
+                    Itirenaire technique d'autres cultures et autres methodes<br>
                     de production de plant (bouturage et greffage)
                 </figcaption>
             </figure>
-            
+
         </section>
     </main>
 
     <!-- Pied de page -->
-    <footer>
+    <footer class="footer">
         <img src="/images_acceuil/Mail.svg">
         <img src="/images_acceuil/logo appel.svg">
         <img src="/images_acceuil/whatsapp.svg">
