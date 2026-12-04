@@ -8,7 +8,7 @@
     align-items: center;
     gap: 12rem;
     background-color: black;
-    font-size: 16px;
+    font-size: 15px;
 
    
 }
@@ -19,14 +19,14 @@
     flex-wrap: wrap;
     color: white;
     align-self: auto;
-    font-size: 12px;
+    font-size: 18px;
     font-family: "GFS Didot", Times, serif;
 }
 
 .logo img {
     display: flex;
     align-self: center;
-    height: 2rem;
+    height: 3rem;
 }
 
 #loupe{
@@ -40,14 +40,14 @@
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-   gap: 8rem;
+   gap: 9rem;
 }
 
 .menu a {
     color: white;
 }
 
-.youtube {
+.vidyoutube {
     display: flex;
     background-color: #DB3535;
     height: 1.75rem;
