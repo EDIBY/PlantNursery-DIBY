@@ -78,28 +78,14 @@
     display: flex;
     align-items: center;
    gap: 8px; 
+   padding: 8px;
    
+
+ }
+ #sect2{
+    background-color: #E8F8E3;
+    border-radius: 1rem;
+    
  }
 
- .message{
-    background-color: #22A64B;
- }
-
- .chapeau {
-    display: flex;
-    align-items: center;
- }
-
- /* Pied de page*/
- .footer{
-    display: flex;
-    align-items: center;
-    background-color: black;
-    color: white;
- }
-
- .icone {
-    display: flex;
-    align-items: center;
-    gap: 12px;
- }
+ 
