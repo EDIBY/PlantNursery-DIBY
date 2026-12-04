@@ -9,8 +9,7 @@
     gap: 12rem;
     background-color: black;
     font-size: 15px;
-
-   
+    
 }
 
 .logo {
@@ -74,14 +73,60 @@
 
  /*Main*/
  /*Première section*/
+.macceuil {
+    display: flex;
+    align-items: center;
+}
+
+.chapeau {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    gap: 10px;
+    margin-top: 1rem;
+    margin-left: 3rem;
+}
+
+.message{
+    background-color: #22A64B;
+    color: white;
+    width: 46.65rem;
+    height: 19rem;
+    border-right: 1rem solid #342020;
+
+}
+
+#apprendre{
+    font-size: 1.25 rem;
+    font-family: 'inter', sans-serif;
+    font-weight: bold;
+    margin-left: 2.5rem;
+    margin-right: 1rem;
+    
+}
+
+#feuille img{
+    width: 40px;
+    height: 40px;
+    
+}
+
+#imageapprendre{
+    width: 46.65rem;
+    height: 19rem;
+
+}
+ 
+#imageapprendre img{
+    width: 46.65rem;
+    height: 19rem;
+}
 
  .sect {
     display: flex;
     align-items: center;
    gap: 8px; 
-   padding: 8px;
-   
-
+   margin: 10px;
  }
  #sect2{
     background-color: #E8F8E3;
