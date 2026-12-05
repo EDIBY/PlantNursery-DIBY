@@ -259,46 +259,49 @@ margin: 0 auto;
     height: 3rem;
  }
 
- /*Style pépinière de la laitue*/
+ /*Style section 4 pépinière de la laitue*/
+
+ /*Rendre fixe les image*/
  figure img{
-    height: 200px;
-    width: 300px;
     display: block;
     margin: 0 auto;
  }
 
+ /* contoure des figures (images et légendes*/
  figure{
     margin-left: 0;
     margin-right: 0;
-    gap: 20;
  }
-
+ /*Position et dimmension des images de la sect4*/
  #sect4 img{
     border-radius: 15px;
     align-content: center;
     width: 300px;
     height: 220px;
-   
  }
 
+ /*espacements entres les éléments de la section 4 et décalage par rapport à la gauche*/
  #sect4{
     gap: 50px;
    margin-left: 70px;
  }
 
+ /* superposition des images et des de la légende colore le fond de leurs espaces*/
 #fig1, #fig2, #fig3{
     position: absolute;
     background: #F2EFEF;
     width: 300px;
     height: 85px;
-    bottom: -51px;
-    border-radius: 15px;
+    bottom: -71px;
+    border-radius: 14px;
 }
 
+/* décalé les textes des légendes des fig1, 2 et 3 de la gauche vers la droite*/
 .pfig {
     margin-left: 40px;
 }
 
+/*Décale les premières lignes des texes de légende des images 1,2 et 3, les rends gras définit leurs espaces*/
 span{
     margin-top: 8px;
     margin-left: 20px;
@@ -306,20 +309,58 @@ span{
     font-weight: bolder;
 }
 
-
+/* superposition des images et le texte de légende colore le fond de leurs espaces*/
 #fig4 {
     position: absolute;
     background: #F2EFEF;
     width: 300px;
     height: 85px;
-    bottom: -51px;
+    bottom: -71px;
     border-radius: 15px;
 }
- 
+/*Décale la légende des images 1,2 et 3, les rends gras définit leurs espaces*/ 
 #tfig4 {
     margin-left: 23px;
     margin-bottom: 4px;
     
 }
 
+/*Style du pied de page*/
 
+/*Couleur du fon et du texte de la class = footer*/
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    color: white;
+    max-width: 1504.8px;
+    }
+
+
+/*définit les dimensions de l'icone mail*/
+#mail img{
+    width: 35px;
+    height: 40px;
+}
+/*définit les dimensions de l'icone localisation*/
+#geo img{
+    width: 40px;
+    height: 30px;
+}
+
+/*définit les dimensions des autres icones*/
+footer img {
+    width: 50px;
+    height: 40px;
+}
+
+/*Alignes les icones whatsapp et autres, définit leur tailles et met les espaces entre elles*/
+.iconef{
+    display: flex;
+    align-items: center;
+    height: 40px;
+    margin-top: 10px;
+    gap: 200px;
+}
+ 
