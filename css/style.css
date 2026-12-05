@@ -72,7 +72,7 @@
 
 
  /*Main*/
- /*Première section*/
+ /*Section message d'acceuil*/
 .macceuil {
     display: flex;
     align-items: center;
@@ -92,7 +92,7 @@
     color: white;
     width: 46.65rem;
     height: 19rem;
-    border-right: 1rem solid #342020;
+    border-right: .5rem solid #342020;
 
 }
 
@@ -126,12 +126,128 @@
     display: flex;
     align-items: center;
    gap: 8px; 
-   margin: 10px;
- }
- #sect2{
-    background-color: #E8F8E3;
-    border-radius: 1rem;
-    
+   margin: 6px;
  }
 
- 
+ /* style de la section 2 etapes de culture*/
+  #sect2{
+    background-color: #E8F8E3;
+    border-radius: 1rem;  
+    height: 180px; 
+ }
+
+ /*style sur les classes etape de la sections 2*/
+
+.etape{
+    margin-left: 1rem;
+    padding: .5rem;
+    border-radius: 5px;
+    height: 180px;
+    width: 200px;    
+}
+
+/*style sur les images des classes de la sections 2*/
+.etape img{
+max-width: 120px;
+height: 89px;
+display:block;
+margin: 0 auto;
+
+}
+
+/* Style du titres des classes etape*/
+.etape h5{
+    margin-top:6px;
+    margin-bottom: 0;
+}
+
+/*margin superieur des paragraphes des classes etape*/
+.etape p{
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/* Style  des classes etapetl*/
+.etapetl{
+    margin-left: 1rem;
+    padding: 0.5rem;
+    height: 180px;
+    width: 200px;
+
+}
+
+/*style sur les images des classes etapetl*/
+.etapetl img{
+    max-width: 120px;
+    height: 89px;
+    display:block;
+    margin: 0 auto;
+
+}
+
+/* Style du titres des classes etapetl*/
+.etapetl h5{
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/*margin superieur des paragraphes des classes etapetl*/
+.etapetl p{
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/* Style de la classe etapespe*/
+.etapespe{
+      margin-left: 1rem;
+    padding: 0.5rem;
+    height: 180px;
+    width: 180px;
+    
+}
+
+/* Style de l'image de la classe etapespe*/
+.etapespe img{
+    height: 92px;
+    display:block;
+    margin: 0 auto;
+}
+
+/* Style du titre de la classe etapespe*/
+.etapespe h5{
+    margin-top: 1px;
+    margin-bottom: 0;
+}
+
+/*margin superieur du paragraphe de la classe etapespe*/
+.etapespe p{
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+ /* style classe metape*/
+ .metape {
+    border-right: 3px solid black;
+    margin-left: 16px;
+ }
+
+ /*style des titres des articles*/
+ .texte{
+    margin-left: 40px;
+    
+ }
+ /*style des paragraphes des articles*/
+ #texte{
+    margin-left: 40px;
+ }
+
+ /*style du message de la section des etapes de culture*/
+ #mesetape{
+    margin-left: 16px;
+    margin-right: 16px;
+    margin-top: 60px;
+ }
+/* ajout d'espace au margin supérieur des articles*/
+ article{
+    margin-top: 30px;
+ }
