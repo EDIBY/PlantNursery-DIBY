@@ -19,7 +19,7 @@
     color: white;
     align-self: auto;
     font-size: 18px;
-    font-family: "GFS Didot", Times, serif;
+    font-family: 'GFS Didot';
 }
 
 .logo img {
@@ -90,8 +90,9 @@
 .message{
     background-color: #22A64B;
     color: white;
-    width: 46.65rem;
-    height: 19rem;
+    width: 47rem;
+    height: 15rem;
+    margin-bottom: 4px;
     border-right: .5rem solid #342020;
 
 }
@@ -106,20 +107,15 @@
 }
 
 #feuille img{
+    margin-top: 15px;
     width: 40px;
     height: 40px;
     
 }
-
-#imageapprendre{
-    width: 46.65rem;
-    height: 19rem;
-
-}
  
 #imageapprendre img{
     width: 46.65rem;
-    height: 19rem;
+    height: 15rem;
 }
 
  .sect {
@@ -251,3 +247,17 @@ margin: 0 auto;
  article{
     margin-top: 30px;
  }
+
+ /*Style de la section de transition*/
+ #sect3{
+    font-size: 1.5rem;
+    height:25px;
+ }
+
+ #sect3 img{
+    margin-top: 5x;
+    height: 3rem;
+ }
+
+ /*Style pépinière de la laitue*/
+ 
