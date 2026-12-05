@@ -8,8 +8,7 @@
     align-items: center;
     gap: 12rem;
     background-color: black;
-    font-size: 15px;
-    
+    font-size: 15px;   
 }
 
 .logo {
@@ -60,8 +59,7 @@
 .youtube a {
     display: flex;
     font-size: 12px;
-    color: black;
-    align-items: safe-center;
+    color: white;
    
 }
  .youtube img{
