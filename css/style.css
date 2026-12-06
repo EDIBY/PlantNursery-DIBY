@@ -441,6 +441,7 @@ body{
    align-items: flex-start;
     gap: 100px;
     margin-right: 40px;
+    height: 250px;
 }
 #imageautre{
     margin-left: 77px;
@@ -515,4 +516,12 @@ body{
     margin-right: 1380px;
     font-family: 'Times New Roman', Times, serif;
     font-weight: bold;
+}
+
+/*Diposition des légendes des images et vidéos du fichier itineraire.html*/
+.legende{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    font-size: 17px;
 }
