@@ -434,18 +434,24 @@ body{
 .media {
     display:flex;
     align-items: center;
-    height: 280px;
-    gap: 80px;
-}/*Taille des images des sections*/
-.media img{
-    width: 420px;
-    height: 320px;
+    flex-direction: column;
+}/*Disposition des images des différentes sections*/
+.image{
+    display: flex;
+   align-items: flex-start;
+    gap: 100px;
+    margin-right: 40px;
+}
+#imageautre{
+    margin-left: 77px;
+    gap: 70px;
+    margin-right: 130px;
 }
 
 /*Dimension figure*/
-figure{
-    margin: 0 0;
-    
+.image img{
+    width: 400px;
+    height: 250px;    
 }
 
 /*Taille des images de la contenues dans autres cultures*/
