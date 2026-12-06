@@ -20,6 +20,7 @@
     color: white;
     font-size: 18px;
     font-family: 'GFS Didot';
+    margin-left: 80px;
 }
 
 /*position et dimension image logo*/
@@ -102,6 +103,7 @@
     margin-left: 3rem;
 }
 
+/**/
 .message{
     background-color: #22A64B;
     color: white;
@@ -384,3 +386,70 @@ footer img {
     align-items: center;
 }
  
+
+
+/*DSTYLE FICHIER ITINERAIRE.HTML*/
+
+/*body background color*/
+body{
+    background-color: #f0fcde;
+    margin-top: 0;
+    margin-left: 0;
+}
+
+/*Aligner les éléments de toutes les sections*/
+.itineraire {
+    display: flex;
+    align-items: center;
+}
+
+/*section pépinière*/
+#pepiniere{
+    display: flex;
+    flex-direction: column;
+}
+
+#parcelle{
+   display: flex;
+    flex-direction: column;  
+} 
+
+#durepiquage{
+   display: flex;
+    flex-direction: column;  
+}
+
+#autresc{
+   display: flex;
+    flex-direction: column;  
+}
+
+#apropos{
+   display: flex;
+    flex-direction: column;  
+}
+
+
+/*alignes le contenu miltimedia des différentes sections*/
+.media {
+    display:flex;
+    align-items: center;
+    gap: 80px;
+}/*Taille des images des sections*/
+.media img{
+    width: 420px;
+    height: 320px;
+}
+
+/*Taille des images de la contenues dans autres cultures*/
+#autresm img{
+    width: 300px;
+    gap: 50px;
+}
+
+/* taille des Videos*/
+.video{
+    width: 400px;
+    height: 250px;
+    margin-bottom: 30px;
+}

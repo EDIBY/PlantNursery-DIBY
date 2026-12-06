@@ -11,7 +11,7 @@
 <body>
     <!-- Entête -->
     <header class="entete">
-        <div class="logo">
+        <div class="logo" id="logo">
             <img src="/images_acceuil/logo.svg" alt="logo">
             <h3>Plant<br><span style="color: #28E83B;">Nursery</span> </h3>
         </div>
@@ -37,11 +37,12 @@
 
     <main>
         <!-- Thème central -->
-        <h1 id="titre">Itinéraire technique de la laitue(<span>Lactuca sativa</span>)</h1>
+        <h1 id="titre">Itinéraire technique de la laitue(<span style="font-style: italic;">Lactuca sativa</span>)</h1>
 
         <!--Le contenu du titre pépinière-->
-        <section class="itineraire" id="Pepiniere">
-            <h2>1. La pépinière</h2>
+        <section class="itineraire" id="pepiniere">
+            <div><h2>1. La pépinière</h2></div>
+            <div class="media">
             <figure>
                 <img src="/images_itineraire/semisplaquealveolé.svg" alt="semis de graine">
                 <figcaption>Semis</figcaption>
@@ -52,19 +53,22 @@
                 <figcaption>Asperger les semis</figcaption>
             </figure>
 
-            <video controls>
+            <video controls class="video">
                 <source src="/images_itineraire/semis graine.mp4" type="video/mp4">
                 <fieldset>Semis de graine de laitue</fieldset>
             </video>
+            </div>
             <p>Choisissez un sol léger, riche en matière organique, bien drainé. Semer en planche de pépinière
                 ou plaque alvéolée dans dans endroit embragé avec une temperature comprise entre 15°C et 25°C.
                 Arrosez en pluie fine pour maintenir le substrat frais et humide.</p>
         </section>
 
         <!--Le contenu du titre préparation de la parcelle agricole-->
-        <section class="itineraire">
-            <h2 id="Preparationparcelle">2. Préparation de la parcelle avant repiquage</h2>
-            <figure>
+        <section class="itineraire" id="parcelle">
+            <div><h2 id="Preparationparcelle">2. Préparation de la parcelle avant repiquage</h2></div>
+            
+            <div class="media">
+            <figure >
                 <img src="/images_itineraire/Amendement.svg" alt="Amendement du sol">
                 <figcaption>Amendement du sol</figcaption>
             </figure>
@@ -74,19 +78,22 @@
                 <figcaption>Labour du sol</figcaption>
             </figure>
 
-            <video controls>
+            <video controls  class="video">
                 <source src="/images_itineraire/Planche.mp4" type="video/mp4">
                 <figcaption>Mise en place des planches</figcaption>
             </video>
+            </div>
             <p>1 à 2 semaines avant le repiquage, nettoyez et labourez du site choisi la terre et
                 incorporez du compost ou du fumier bien décomposé pour enrichir etameublir le sol.
                 Formez ensuite des planches bien nivelées. </p>
         </section>
 
         <!--Le contenu du titredu repiquage à la recolte-->
-        <section class="itineraire" id="Durepiquage">
-            <h2>3. Du repiquage à la recolte</h2>
-            <video controls>
+        <section class="itineraire" id="durepiquage">
+            <div><h2>3. Du repiquage à la recolte</h2></div>
+
+            <div class="media">
+            <video controls class="video">
                 <source src="/images_itineraire/Download.mp4" type="video/mp4">
                 <figcaption>Repiquage de plantule de laitue</figcaption>
             </video>
@@ -99,6 +106,7 @@
                 <img src="/images_itineraire/aspersion d'eau.svg" alt="aspersion d'eau sur les semis">
                 <figcaption>Asperger les semis</figcaption>
             </figure>
+        </div>
 
             <p>Repiquez les plants à 25-30 cm d'écart sans enterrer le collet, maintenir le sol
                 régulièrement frais avec des sarclages et un léger apport azoté à mi-parcours tout
@@ -107,8 +115,10 @@
         </section>
 
         <!--Le contenu du titre Autres cultures -->
-        <section class="itineraire" id="Autrescultures">
-            <h2>4. Autres cultures vivrières et methodes de production de plants </h2>
+        <section class="itineraire" id="autresc">
+            <div><h2>4. Autres cultures vivrières et methodes de production de plants </h2></div>
+            
+            <div class="media" id="autresm">
             <figure>
                 <a href="https://fr.scribd.com/document/592282258/FIT-Tomate-2014" target="_blank">
                     <img src="/images_itineraire/parcelle tomate 1.svg" alt="Parcelle de tomate">
@@ -139,14 +149,17 @@
                 </a>
                 <figcaption>Plant greffé</figcaption>
             </figure>
+            </div>
 
             <p>Vous pourriez consulter la fiche technique de la tomate , du manioc et d’autres techniques
                 de production de plant en pépinière en cliquant sur l’image.</p>
         </section>
 
         <!--Le contenu du titre A propos-->
-        <section class="itineraire">
-            <h2 id="Apropos">A propos</h2>
+        <section class="itineraire" id="apropos">
+            <div><h2 id="Apropos">A propos</h2></div>
+
+            <div class="media">
             <figure>
                 <img src="/images_itineraire/ferme connecté.svg" alt="Ferme équipée de capteur agricole">
                 <figcaption>Ferme connectée</figcaption>
@@ -161,13 +174,14 @@
                 <img src="/images_itineraire/application.svg" alt="Application de vente de produits agricoles">
                 <figcaption>Digitalisation du marché vivvrier</figcaption>
             </figure>
+            </div>
 
             <p>La Digital Farming School forme une nouvelle génération d'agriculteurs, de jeunes entrepreneurs
                 et de techniciens capables d'allier pratiques agronomiques durables et outils numériques pour
                 rendre l'agriculture plus rentable, résiliente et accessible.</p>
         </section>
 
-        <p><a href="itineraire.html#titre">Remonter</a></p>
+        <p><a href="itineraire.html#logo">Remonter</a></p>
     </main>
 
     <footer>
