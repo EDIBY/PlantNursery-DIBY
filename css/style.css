@@ -392,7 +392,7 @@ footer img {
 
 /*body background color*/
 body{
-    background-color: #f0fcde;
+    background-color: #f2fde3;
     margin-top: 0;
     margin-left: 0;
 }
@@ -434,11 +434,18 @@ body{
 .media {
     display:flex;
     align-items: center;
+    height: 280px;
     gap: 80px;
 }/*Taille des images des sections*/
 .media img{
     width: 420px;
     height: 320px;
+}
+
+/*Dimension figure*/
+figure{
+    margin: 0 0;
+    
 }
 
 /*Taille des images de la contenues dans autres cultures*/
@@ -452,4 +459,54 @@ body{
     width: 400px;
     height: 250px;
     margin-bottom: 30px;
+}
+
+/*Police, taille et couleur des textes*/
+/*Mise en forme du h1*/
+#titre {
+    display: flex;
+    font-size: 28px;
+    margin-left: 300px;
+    margin-top: 30PX;
+    margin-bottom: 0;
+    color: #109906;
+    font-weight: bold;
+    word-spacing: 4px;
+}
+
+#titre span{
+    margin-left: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+/*Mise en formes des titres des sections*/
+.titresec{
+    display: flex;
+    margin-right: 1330px;
+    margin-bottom: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.titreparcelle{
+    margin-right: 1020px;
+     font-family: 'Times New Roman', Times, serif;
+     font-weight: bold;
+}
+.titrerepiquage{
+    margin-right: 1200px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.titreautres{
+    margin-right: 830px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+
+}
+.titreapropos{
+    margin-right: 1380px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
 }
