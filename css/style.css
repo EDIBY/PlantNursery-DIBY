@@ -6,76 +6,94 @@
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    gap: 12rem;
-    background-color: black;
-    font-size: 15px;   
+    gap: 10rem;
+    background-color: rgb(25, 24, 24);
+    font-size: 1rem;   
+    
 }
 
+/*Style du logo*/
 .logo {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     color: white;
-    align-self: auto;
     font-size: 18px;
     font-family: 'GFS Didot';
 }
 
+/*position et dimension image logo*/
 .logo img {
     display: flex;
     align-self: center;
     height: 3rem;
 }
-
-#loupe{
-    height: .1rem;
-    align-content: flex-end;
-
+/*position deuxième partie du text logo*/
+.logo span{
+    margin-left: 0;
 }
 
+/*Style de la classe menu*/
 .menu{
     list-style: none;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-   gap: 9rem;
+   gap: 4rem;
 }
 
+/*couleur,retrait du trait*/
 .menu a {
+    text-decoration: none;
     color: white;
 }
 
-.vidyoutube {
+/*Style du bouton toutube*/
+.youtube{
     display: flex;
-    background-color: #DB3535;
-    height: 1.75rem;
-    width: 4.5rem;
-    border-radius: 4px;
-    gap: 2px;
-   flex-direction: row;
-   flex-wrap: wrap;
-   align-items: safe-center;
+    align-items: center;
+    gap: 5px;
+    background-color: #18d152;
+    width: 7rem;
+    height: 2.5rem;
+    border-radius: 10px;
+    
 }
-.youtube a {
-    display: flex;
-    font-size: 12px;
-    color: white;
+/*dimension et écalage du logo display*/
+.youtube img{
+    height: 21px;
+     margin-left: 13px;
+     margin-top: 2px;
+}
+/*couleur, taille et retrait du trait*/
+.youtube a{
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+/*dimension barre de recherche*/
+#loupe{
+    height: 33px;
+    width: 160px;
+    border: 2px solid rgb(183, 183, 183);
+    border-radius: 10px;
+    margin-left: 60px;
    
 }
- .youtube img{
-    display: flex;
-    height: 1.25rem;
-    
- }
-
+#loupe img{
+    margin-top: 2px;
+    height: 30px;
+}
 
  /*Main*/
- /*Section message d'acceuil*/
-.macceuil {
+ /* 1er Section du main*/
+ /*partie texte, aligné le contenu*/
+ .macceuil {
     display: flex;
     align-items: center;
 }
-
+/*Première ligne avec le logo diplomé*/
 .chapeau {
     display: flex;
     align-items: center;
@@ -332,7 +350,6 @@ footer {
     align-items: center;
     background-color: black;
     color: white;
-    max-width: 1504.8px;
     }
 
 
