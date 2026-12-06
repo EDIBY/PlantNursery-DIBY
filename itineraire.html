@@ -13,29 +13,31 @@
     <header class="entete">
         <div class="logo">
             <img src="/images_acceuil/logo.svg" alt="logo">
-            <h3>Plant <br><span style="color: #28E83B;">Nursery</span></h3>
+            <h3>Plant<br><span style="color: #28E83B;">Nursery</span> </h3>
         </div>
 
         <nav>
             <lu class="menu">
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="https://reca-niger.org/IMG/pdf/FT_Laitue_CRADosso_V1.pdf" target="_blank">Fiches techniques</a></li>
-                <li> <a href="itineraire.html#Apropos">A propos</a></li>
+                <li><a href="itineraire.html">Itinéraire Technique</a></li>
+                <li><a href="itineraire.html#Apropos">A propos</a></li>
             </lu>
         </nav>
 
-        <img src="/images_acceuil/loupe-et-icone-de-recherche-de-couleur-verte 4 1.svg" alt="outil de recherche">
+        <div id="loupe"><img src="/images_acceuil/loupe-et-icone-de-recherche-de-couleur-verte 4 1.svg"></div>
 
         <div class="youtube">
-            <img src="/images_acceuil/png-clipart-black-play-button-icon-youtube-computer-icons-social-media-play-button-angle-rectangle-thumbnail 1.svg">
-            <p><a href="https://www.youtube.com/results?search_query=culture+laitue" target="_blank">YouTube</a></p>
+            <img
+                src="/images_acceuil/png-clipart-black-play-button-icon-youtube-computer-icons-social-media-play-button-angle-rectangle-thumbnail 1.svg">
+            <p id="youtube"><a href="https://www.youtube.com/results?search_query=culture+laitue"
+                    target="_blank">YouTube</a></p>
         </div>
 
     </header>
 
     <main>
         <!-- Thème central -->
-        <h1>Itinéraire technique de la laitue(<span>Lactuca sativa</span>)</h1>
+        <h1 id="titre">Itinéraire technique de la laitue(<span>Lactuca sativa</span>)</h1>
 
         <!--Le contenu du titre pépinière-->
         <section class="itineraire" id="Pepiniere">
@@ -60,7 +62,7 @@
         </section>
 
         <!--Le contenu du titre préparation de la parcelle agricole-->
-        <section class="itineraire" >
+        <section class="itineraire">
             <h2 id="Preparationparcelle">2. Préparation de la parcelle avant repiquage</h2>
             <figure>
                 <img src="/images_itineraire/Amendement.svg" alt="Amendement du sol">
@@ -82,7 +84,7 @@
         </section>
 
         <!--Le contenu du titredu repiquage à la recolte-->
-        <section class="itineraire"  id="Durepiquage">
+        <section class="itineraire" id="Durepiquage">
             <h2>3. Du repiquage à la recolte</h2>
             <video controls>
                 <source src="/images_itineraire/Download.mp4" type="video/mp4">
@@ -105,7 +107,7 @@
         </section>
 
         <!--Le contenu du titre Autres cultures -->
-        <section class="itineraire"  id="Autrescultures">
+        <section class="itineraire" id="Autrescultures">
             <h2>4. Autres cultures vivrières et methodes de production de plants </h2>
             <figure>
                 <a href="https://fr.scribd.com/document/592282258/FIT-Tomate-2014" target="_blank">
@@ -143,7 +145,7 @@
         </section>
 
         <!--Le contenu du titre A propos-->
-        <section class="itineraire" >
+        <section class="itineraire">
             <h2 id="Apropos">A propos</h2>
             <figure>
                 <img src="/images_itineraire/ferme connecté.svg" alt="Ferme équipée de capteur agricole">
@@ -165,15 +167,26 @@
                 rendre l'agriculture plus rentable, résiliente et accessible.</p>
         </section>
 
-        <p><a href="#Haut">Remonter</a></p>
+        <p><a href="itineraire.html#titre">Remonter</a></p>
     </main>
 
-    <footer class="footer">
-        <img src="/images_acceuil/Mail.svg">
-        <img src="/images_acceuil/logo appel.svg">
-        <img src="/images_acceuil/whatsapp.svg">
-        <img src="/images_acceuil/localisation.svg">
-        <p>© 2026. Tous droits reservés</p>
+    <footer>
+        <div class="iconef">
+            <div id="mail"><a
+                    href="mailto:https://mail.google.com/mail/u/0/?ogbl#inbox?compose=GTvVlcRwPxGLmMxhzSqMSCjXswvvkdbLqjwqlVlQNJHQdtMhPfcMPRZtnxnZnMHdKVDLkDdZXzbbh"
+                    target="_blank"><img src="/images_acceuil/Mail.svg"></div></a>
+            <div class="appel">
+                <img src="/images_acceuil/logo appel.svg">
+                <p>Tel:+2250778703279</p>
+            </div>
+            <a href="tel:+2250778703279" target="_blank"><img src="/images_acceuil/whatsapp.svg"></a>
+            <div id="geo"><a
+                    href="https://www.google.com/maps/place/Digital+Farming+School+-+DFS-/@6.8936619,-5.225908,16z/data=!4m6!3m5!1s0xfb8910067ef8f53:0x4125a3e31f76a0b7!8m2!3d6.8954265!4d-5.2261519!16s%2Fg%2F11y3mrcgvn?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                    target="_blank"><img src="/images_acceuil/localisation.svg"></a></div>
+        </div>
+        <small>
+            <p>© 2026. Tous droits reservés</p>
+        </small>
     </footer>
 </body>
 
