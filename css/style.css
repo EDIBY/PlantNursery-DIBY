@@ -1,10 +1,17 @@
 
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+/*Adaptation à tout type d'écran*/
+
 /*Organisation de l'entête*/
 
 .entete {
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
     align-items: center;
     gap: 10rem;
     background-color: rgb(25, 24, 24);
@@ -88,10 +95,19 @@
 
  /*Main*/
  /* 1er Section du main*/
+.sect {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   gap: 8px; 
+   margin: 6px;
+   flex-wrap: wrap;
+ }
  /*partie texte, aligné le contenu*/
  .macceuil {
     display: flex;
     align-items: center;
+    height: 300px;
 }
 /*Première ligne avec le logo diplomé*/
 .chapeau {
@@ -99,16 +115,16 @@
     align-items: center;
     font-size: 1rem;
     gap: 10px;
-    margin-top: 1rem;
+    margin-top: 30px;
     margin-left: 3rem;
 }
 
-/**/
+/* Style de la 1er section de la page d'acceuil*/
 .message{
     background-color: #22A64B;
     color: white;
-    width: 47rem;
-    height: 15rem;
+    width: 800px;
+    height: 300px;
     margin-bottom: 4px;
     border-right: .5rem solid #342020;
 
@@ -118,8 +134,10 @@
     font-size: 1.25 rem;
     font-family: 'inter', sans-serif;
     font-weight: bold;
-    margin-left: 2.5rem;
-    margin-right: 1rem;
+    margin-left: 60px;
+    margin-right: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
     
 }
 
@@ -131,29 +149,23 @@
 }
  
 #imageapprendre img{
-    width: 46.65rem;
-    height: 15rem;
+    width: 747px;
+    height: 300px;
 }
 
- .sect {
-    display: flex;
-    align-items: center;
-   gap: 8px; 
-   margin: 6px;
- }
 
  /* style de la section 2 etapes de culture*/
   #sect2{
     background-color: #E8F8E3;
-    border-radius: 1rem;  
+    border-radius: 16px;  
     height: 180px; 
+    margin-left: 20px;
  }
 
  /*style sur les classes etape de la sections 2*/
 
 .etape{
     margin-left: 1rem;
-    padding: .5rem;
     border-radius: 5px;
     height: 180px;
     width: 200px;    
@@ -170,7 +182,7 @@ margin: 0 auto;
 
 /* Style du titres des classes etape*/
 .etape h5{
-    margin-top:6px;
+    margin-top:1px;
     margin-bottom: 0;
 }
 
@@ -183,7 +195,6 @@ margin: 0 auto;
 /* Style  des classes etapetl*/
 .etapetl{
     margin-left: 1rem;
-    padding: 0.5rem;
     height: 180px;
     width: 200px;
 
@@ -195,7 +206,7 @@ margin: 0 auto;
     height: 89px;
     display:block;
     margin: 0 auto;
-
+    
 }
 
 /* Style du titres des classes etapetl*/
@@ -278,12 +289,6 @@ margin: 0 auto;
 
  /*Style section 4 pépinière de la laitue*/
 
- /*Rendre fixe les image*/
- figure img{
-    display: block;
-    margin: 0 auto;
- }
-
  /* contoure des figures (images et légendes*/
  figure{
     margin-left: 0;
@@ -309,7 +314,7 @@ margin: 0 auto;
     background: #F2EFEF;
     width: 300px;
     height: 85px;
-    bottom: -71px;
+    bottom: -120px;
     border-radius: 14px;
 }
 
@@ -332,7 +337,7 @@ span{
     background: #F2EFEF;
     width: 300px;
     height: 85px;
-    bottom: -71px;
+    bottom: -120px;
     border-radius: 15px;
 }
 /*Décale la légende des images 1,2 et 3, les rends gras définit leurs espaces*/ 
@@ -392,9 +397,13 @@ footer img {
 
 /*body background color*/
 body{
-    background-color: #f2fde3;
+    background-color: white;
     margin-top: 0;
     margin-left: 0;
+}
+
+.main1{
+    background-color:#f2fde3;
 }
 
 /*Aligner les éléments de toutes les sections*/
@@ -426,7 +435,7 @@ body{
 
 #apropos{
    display: flex;
-    flex-direction: column;  
+    flex-direction: column; 
 }
 
 
@@ -441,30 +450,42 @@ body{
    align-items: flex-start;
     gap: 100px;
     margin-right: 40px;
-    height: 250px;
+    height: 260px;
 }
 #imageautre{
     margin-left: 77px;
     gap: 70px;
     margin-right: 130px;
 }
+#imageapropos{
+    height: 244px;
+}
 
-/*Dimension figure*/
+/*Dimension des images des différentes sections*/
 .image img{
     width: 400px;
     height: 250px;    
 }
 
+.video{
+    margin-bottom: 10px;
+}
+
 /*Taille des images de la contenues dans autres cultures*/
 #autresm img{
     width: 300px;
+    height: 220px;
     gap: 50px;
+}
+#imageautre{
+    height: 215px;
+
 }
 
 /* taille des Videos*/
 .video{
     width: 400px;
-    height: 250px;
+    height: 240px;
     margin-bottom: 30px;
 }
 
@@ -524,4 +545,90 @@ body{
     align-items: center;
     gap: 200px;
     font-size: 17px;
+    height: 18px;
+    margin-bottom: 20px;
+}
+
+/*Disposition des légendes des images du titre pépinière*/
+#legende1{
+    margin-right: 250px;
+}
+.b1{
+    margin-left:240px ;  
+}
+.c1{
+    margin-right: 0px;
+    margin-left: 160px;
+}
+
+#legende2{
+   margin-right: 250px;
+}
+.a2{
+    margin-left: 10px;
+}
+.b2{
+    margin-left:150px ;  
+}
+.c2{
+    margin-right: 0px;
+    margin-left: 170px;
+}
+
+#legende3{
+    margin-right: 250px;
+    margin-top: 5px;
+}
+.a3{
+    margin-right: 80px;
+}
+.b3{
+    margin-right: 160px;
+}
+.c3{
+    margin-right: 100px;
+}
+
+#legende4{
+    margin-right: 320px;
+}
+.a4{
+    margin-left: 80px;
+}
+.b4{
+   margin-left: 30px;
+}
+.c4{
+    margin-left: 20px;
+}
+
+#legende5{
+    margin-right: 200px;
+}
+.b5{
+    margin-left: 170px;
+}
+.a5{
+    margin-right: 10px;
+}
+
+/*DIsposition et style du paragraphe*/
+
+.paralong {
+
+    margin: 0;
+    margin-bottom: 10px;
+    margin-left: 15px;
+}
+
+.para2{
+    margin: 0;
+    margin-right: 150px;
+    margin-bottom: 10px;
+}
+
+.para4{
+    margin: 0;
+    margin-right: 430px;
+    margin-bottom: 11px;
 }
