@@ -168,7 +168,8 @@
     margin-left: 1rem;
     border-radius: 5px;
     height: 180px;
-    width: 200px;    
+    width: 200px;
+    margin-top: 5px; 
 }
 
 /*style sur les images des classes de la sections 2*/
@@ -176,7 +177,8 @@
 max-width: 120px;
 height: 89px;
 display:block;
-margin: 0 auto;
+margin-top: 5px;
+
 
 }
 
@@ -194,9 +196,10 @@ margin: 0 auto;
 
 /* Style  des classes etapetl*/
 .etapetl{
-    margin-left: 1rem;
+    margin-left: 10px;
     height: 180px;
     width: 200px;
+    margin-top: 5px;
 
 }
 
@@ -206,7 +209,8 @@ margin: 0 auto;
     height: 89px;
     display:block;
     margin: 0 auto;
-    
+    margin-top: 5px;
+
 }
 
 /* Style du titres des classes etapetl*/
@@ -227,15 +231,18 @@ margin: 0 auto;
     padding: 0.5rem;
     height: 180px;
     width: 180px;
-    
+    margin-top: 5px;
+    margin-left: 20px;
 }
+    
+
 
 /* Style de l'image de la classe etapespe*/
 .etapespe img{
     height: 92px;
     display:block;
-    margin: 0 auto;
-}
+    }
+    
 
 /* Style du titre de la classe etapespe*/
 .etapespe h5{
