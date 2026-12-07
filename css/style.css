@@ -107,7 +107,7 @@
  .macceuil {
     display: flex;
     align-items: center;
-    height: 300px;
+    min-height: 300px;
 }
 /*Première ligne avec le logo diplomé*/
 .chapeau {
@@ -124,9 +124,9 @@
     background-color: #22A64B;
     color: white;
     width: 800px;
-    height: 300px;
+    min-height: 300px;
     margin-bottom: 4px;
-
+    border-right: 8px solid rgb(35, 1, 1);
 }
 
 #apprendre{
@@ -158,8 +158,9 @@
   #sect2{
     background-color: #E8F8E3;
     border-radius: 16px;  
-    height: 180px; 
+    min-height: 180px; 
     margin-left: 20px;
+    margin-bottom: 0;
  }
 
  /*style sur les classes etape de la sections 2*/
@@ -227,7 +228,7 @@
 .etapespe{
       margin-left: 1rem;
     padding: 0.5rem;
-    height: 180px;
+    height: 160px;
     width: 180px;
     margin-top: 0;
     margin-left: 43px;
@@ -288,15 +289,17 @@
  }
 
  /*Style de la section de transition*/
- #sect3{
-    font-size: 1.5rem;
-    height:25px;
- }
+#sect3{
+    font-size: 20px;
+    min-height: 30px;
+    margin: 0;
+    word-spacing: normal;
+}
 
- #sect3 img{
-    margin-top: 5x;
-    height: 3rem;
- }
+#sect3 img{
+    height: 40px;
+
+}
 
  /*Style section 4 pépinière de la laitue*/
 
@@ -315,7 +318,7 @@
 
  /*espacements entres les éléments de la section 4 et décalage par rapport à la gauche*/
  #sect4{
-    gap: 50px;
+    gap: 60px;
    margin-left: 70px;
  }
 
@@ -325,7 +328,7 @@
     background: #F2EFEF;
     width: 300px;
     height: 85px;
-    bottom: -120px;
+    bottom: -171px;
     border-radius: 14px;
 }
 
@@ -348,7 +351,7 @@ span{
     background: #F2EFEF;
     width: 300px;
     height: 85px;
-    bottom: -120px;
+    bottom: -171px;
     border-radius: 15px;
 }
 /*Décale la légende des images 1,2 et 3, les rends gras définit leurs espaces*/ 
@@ -359,7 +362,6 @@ span{
 }
 
 /*Style du pied de page*/
-
 /*Couleur du fon et du texte de la class = footer*/
 footer {
     display: flex;
@@ -413,7 +415,7 @@ body{
     margin-left: 0;
 }
 
-.main1{
+.body2{
     background-color:#f2fde3;
 }
 
