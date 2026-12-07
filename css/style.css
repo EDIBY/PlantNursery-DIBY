@@ -126,7 +126,6 @@
     width: 800px;
     height: 300px;
     margin-bottom: 4px;
-    border-right: .5rem solid #342020;
 
 }
 
@@ -145,6 +144,7 @@
     margin-top: 15px;
     width: 40px;
     height: 40px;
+    margin-bottom: 20px;
     
 }
  
@@ -164,42 +164,40 @@
 
  /*style sur les classes etape de la sections 2*/
 
-.etape{
-    margin-left: 1rem;
+.etapec{
+    margin-left: 43px;
     border-radius: 5px;
     height: 180px;
     width: 200px;
-    margin-top: 5px; 
+    margin-top: 16px;
 }
 
 /*style sur les images des classes de la sections 2*/
-.etape img{
-max-width: 120px;
-height: 89px;
-display:block;
-margin-top: 5px;
-
-
+.etapec img{
+    display: block;
+    max-width: 120px;
+    height: 89px;
+    margin: 0 auto;
 }
 
 /* Style du titres des classes etape*/
-.etape h5{
-    margin-top:1px;
+.etapec h5{
+    margin-top:6px;
     margin-bottom: 0;
 }
 
 /*margin superieur des paragraphes des classes etape*/
-.etape p{
+.etapec p{
     margin-top: 6px;
-    margin-bottom: 0;
+    margin-bottom: 10px;
 }
 
 /* Style  des classes etapetl*/
 .etapetl{
-    margin-left: 10px;
+    margin-left: 40px;
     height: 180px;
     width: 200px;
-    margin-top: 5px;
+    margin-top: 8px;
 
 }
 
@@ -231,8 +229,8 @@ margin-top: 5px;
     padding: 0.5rem;
     height: 180px;
     width: 180px;
-    margin-top: 5px;
-    margin-left: 20px;
+    margin-top: 0;
+    margin-left: 43px;
 }
     
 
@@ -241,12 +239,14 @@ margin-top: 5px;
 .etapespe img{
     height: 92px;
     display:block;
+    margin: 0 auto;
+    margin-top: 0;
     }
     
 
 /* Style du titre de la classe etapespe*/
 .etapespe h5{
-    margin-top: 1px;
+    margin-top: 6px;
     margin-bottom: 0;
 }
 
@@ -259,7 +259,11 @@ margin-top: 5px;
  /* style classe metape*/
  .metape {
     border-right: 3px solid black;
-    margin-left: 16px;
+    width: 180px;
+    height: 140px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
  }
 
  /*style des titres des articles*/
@@ -276,7 +280,7 @@ margin-top: 5px;
  #mesetape{
     margin-left: 16px;
     margin-right: 16px;
-    margin-top: 60px;
+    margin-top: 30px;
  }
 /* ajout d'espace au margin supérieur des articles*/
  article{
