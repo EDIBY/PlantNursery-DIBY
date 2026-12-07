@@ -463,7 +463,7 @@ body{
    align-items: flex-start;
     gap: 100px;
     margin-right: 40px;
-    height: 260px;
+    min-height: 260px;
 }
 #imageautre{
     margin-left: 77px;
@@ -471,7 +471,7 @@ body{
     margin-right: 130px;
 }
 #imageapropos{
-    height: 244px;
+    min-height: 244px;
 }
 
 /*Dimension des images des différentes sections*/
